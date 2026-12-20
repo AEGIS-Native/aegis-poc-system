@@ -1,2 +1,3 @@
-# hub-stage2-public
-Staging test repository for AEGIS Hub stage-2 probes (empty; no code, no data)
+# aegis-poc-system
+
+This Native tree contains the original Hub stage 2 probe and a credential regression workflow under `.github/workflows/`. No proof-of-concept implementation or datasets are present in this revision. Inspect the workflow for the checks it runs before adding a fixture.
