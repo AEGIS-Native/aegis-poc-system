@@ -6,7 +6,7 @@ Status: concept/design only; no code published. AGOP is unissued. No token, wall
 
 Learn about the Alliance at https://hub.aegishome.org ; Hub MCP https://hub.aegishome.org/mcp is a collaboration connection, not a blockchain interface. Contact: contact@aegishome.org.
 
-License: actual repository license to be verified/selected by Founder; no extra rights claimed.
+Licence. Texts: CC BY 4.0 (LICENSE-DOCS). Code: Apache-2.0 (LICENSE).
 
 ## Offline worked example
 
