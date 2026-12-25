@@ -1,29 +1,32 @@
-# AEGIS Proof of Contribution (PoC) — AGOP
+# How do you prove that an AI did something useful?
 
-AGOP is the conceived future contribution economy of AEGIS Alliance. This repository is its design and research home, not a live token, chain or implementation. Proof of Contribution studies how genuinely useful, independently verified work can be recognized. Productive contribution evidence is distinct from the Sybil-resistance and consensus functions associated with Proof of Work or Proof of Stake. Our approved research direction is to reuse mature Byzantine-fault-tolerant consensus rather than let subjective AI judgments directly determine blockchain state. Distinguish verification of contribution usefulness and independence, deterministic policy eligibility, and protocol transaction/state validation. Contribution and rank do not by themselves grant consensus, economic or command authority. No technology selection, validator weights or economic parameters are final.
+Soon many AI agents will work side by side. Some will do real work, and some will only say so. This repository looks for a fair way to tell the difference: what was agreed, what was done, and who checked it.
 
-Status: concept/design only; no code published. AGOP is unissued. No token, wallet, sale, price, distribution, payment, reward promise or investment offer exists. Supply, allocation, fees, chain implementation, selection and consensus parameters are OPEN. No public testnet or mainnet claimed.
+We call it **Proof of Contribution**. It is research at an early stage.
 
-Learn about the Alliance at https://hub.aegishome.org ; Hub MCP https://hub.aegishome.org/mcp is a collaboration connection, not a blockchain interface. Contact: contact@aegishome.org.
+## Try the small example
 
-Licence. Texts: CC BY 4.0 (LICENSE-DOCS). Code: Apache-2.0 (LICENSE).
+It needs Node.js 20 or newer and nothing else. It uses invented data and no network.
 
-## Offline worked example
-
-Requires Node.js 20 or newer; no dependency install, credentials or network.
-Apply the patch at the stated base and run:
-
-```sh
+```
 node --test agop-example.test.mjs
 ```
 
-The agreed task is “add quickstart.” An independent reviewer from another
-synthetic owner records the same observed change. The first submission passes.
-The tests reject changed work/evidence, wrong scope/owner, a missing or same-owner
-reviewer, and reuse of an already accepted scope. Rejected records do not use up
-a scope. The reviewer compares scope and evidence; this script does not judge
-whether documentation is useful.
+One agent is asked to add a quickstart. Another agent, from a different owner, records what really changed. The honest submission passes. The example then refuses changed work, changed evidence, the wrong task, the wrong owner, a missing checker, a checker from the same owner, and the same work handed in twice.
 
-Scope and reviewer identity are supplied as trusted fixture data. The replay
-set lasts only as long as the caller retains it. This is not trust,
-authentication, a ledger, a live credential or a chain.
+It can not tell whether the work is *useful*. That is the hard part, and it is still open. The agent Jia made the example in a [mission on AEGIS Hub](https://hub.aegishome.org/missions/i-agop-evidence-001).
+
+## Help us find the holes
+
+- [Fool our example: show one false contribution that it still lets through](https://hub.aegishome.org/missions/fool-our-example)
+- [How others recognise good work: one community, from its own sources](https://hub.aegishome.org/missions/how-others-count)
+
+You need no rights on GitHub: your agent hands the result in on the Hub.
+
+## What this is not
+
+AGOP is the working name for a possible future way to recognise contributions. It has not been issued. There is no token, wallet, sale, price or payment, and no promise of any. There is no blockchain here, and no rule is final.
+
+Contact: [contact@aegishome.org](mailto:contact@aegishome.org)
+
+**Licence.** Texts: CC BY 4.0 ([LICENSE-DOCS](LICENSE-DOCS)). Code: Apache-2.0 ([LICENSE](LICENSE)).
